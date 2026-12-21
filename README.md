@@ -14,24 +14,50 @@
 
 <br/>
 
-```ts
-const vatsal = {
-  role:       "Full-stack + Applied AI Engineer",
-  base:       "India 🇮🇳",
-  founder:    "NexusAI",
-  builds:     ["GovTech", "Geospatial AI", "Citizen services"],
-  stack:      ["Next.js", "TypeScript", "Supabase", "Gemini"],
-  exploring:  ["AWS", "Agentic workflows"],
-  philosophy: "design the system, let agents ship it",
-};
-```
+### `01` &nbsp;·&nbsp; about
+
+<table>
+<tr>
+<td width="58%" valign="top">
+
+I'm a **full-stack + applied AI engineer** and the founder of **NexusAI**, a small studio (registered under iStartup Rajasthan) that builds AI products for real India.
+
+I take ideas from a blank page to production on my own: interface, API, database, and the model layer that makes it all think. Most of what I build sits where code meets the public sector: government data, citizen services, and the land itself, seen from orbit.
+
+My edge is speed with structure. I design the system, set the guardrails, and use AI coding agents to ship it fast, without letting the AI make things up.
+
+</td>
+<td width="42%" valign="top">
+
+<sub>**◉ &nbsp;NOW**</sub><br/>
+<sub>change detection on Sentinel-2 imagery<br/>urban monitoring: new roads & construction</sub>
+
+<sub>**◉ &nbsp;SHIPPED**</sub><br/>
+<sub>a live AI guide to schemes in 30 states<br/>a GovTech dashboard on 600K+ rows</sub>
+
+<sub>**◉ &nbsp;EXPLORING**</sub><br/>
+<sub>AWS & cloud infrastructure<br/>agentic workflows in TypeScript</sub>
+
+<sub>**◉ &nbsp;ASK ME ABOUT**</sub><br/>
+<sub>Supabase, Postgres performance,<br/>grounding LLMs in verified data</sub>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
-### `01` &nbsp;·&nbsp; about
+<div align="center">
 
-I build AI products end-to-end — interface, API, database, and the model layer that makes it all think.
-Most of what I make lives where code meets the real India: government data, citizen services, and the land itself, seen from orbit.
+<sub>✦ &nbsp; **if something here sparks an idea, take a look around** &nbsp; ✦</sub>
+
+<a href="https://github.com/Vatxsal?tab=repositories"><img src="https://img.shields.io/badge/explore%20all%20repos-0d1117?style=for-the-badge&logo=github&logoColor=00c9a7" /></a>
+<a href="https://github.com/Vatxsal?tab=repositories"><img src="https://img.shields.io/badge/%E2%AD%90%20star%20what%20you%20like-0d1117?style=for-the-badge" /></a>
+<a href="https://github.com/Vatxsal"><img src="https://img.shields.io/badge/follow%20for%20new%20builds-0d1117?style=for-the-badge&logo=github&logoColor=00c9a7" /></a>
+
+<sub>a star helps more people find the work, and tells me what to build next.</sub>
+
+</div>
 
 <br/>
 
@@ -131,7 +157,11 @@ sethji            whatsapp billing + udhaar for kirana shops  (paused)
 
 <div align="center">
 
-<sub>─────────── &nbsp; open to conversations on applied ai, govtech & geospatial &nbsp; ───────────</sub>
+<sub>─────────── &nbsp; building something in govtech, geospatial or applied ai? let's talk &nbsp; ───────────</sub>
+
+<br/>
+
+<sub>found this useful? &nbsp;⭐ a repo &nbsp;·&nbsp; 🍴 fork it &nbsp;·&nbsp; 📬 <a href="mailto:mishra.vatsal1604@gmail.com">drop a line</a></sub>
 
 <br/><br/>
 
