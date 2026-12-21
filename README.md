@@ -157,7 +157,7 @@ sethji            whatsapp billing + udhaar for kirana shops  (paused)
 
 <div align="center">
 
-<sub>─────────── &nbsp; building something in govtech, geospatial or applied ai? let's talk &nbsp; ───────────</sub>
+<sub>─────────── &nbsp; curious about every corner of tech. got something interesting? let's talk &nbsp; ───────────</sub>
 
 <br/>
 
